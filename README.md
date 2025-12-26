@@ -339,6 +339,3 @@ if __name__ == "__main__":
 Thus we have created a agentic ai research using react and executed successfully..
 
 
-
-
-## Getting Star
